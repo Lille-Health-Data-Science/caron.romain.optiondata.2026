@@ -1,0 +1,67 @@
+{
+  "A": {
+    "jours": {
+      "2026-11-30": {
+        "lignes": 106,
+        "json": 2,
+        "annules": 3,
+        "patient_inconnu": 4,
+        "texte_absent": 3,
+        "doublons": 4,
+        "valides": 90,
+        "remplacements": 2,
+        "en_vigueur": 88
+      },
+      "2026-12-01": {
+        "lignes": 97,
+        "json": 2,
+        "annules": 4,
+        "patient_inconnu": 2,
+        "texte_absent": 3,
+        "doublons": 2,
+        "valides": 84,
+        "remplacements": 2,
+        "en_vigueur": 170
+      },
+      "2026-12-02": {
+        "lignes": 96,
+        "json": 2,
+        "annules": 4,
+        "patient_inconnu": 3,
+        "texte_absent": 2,
+        "doublons": 2,
+        "valides": 83,
+        "remplacements": 3,
+        "en_vigueur": 250
+      },
+      "2026-12-03": {
+        "lignes": 99,
+        "json": 1,
+        "annules": 3,
+        "patient_inconnu": 2,
+        "texte_absent": 3,
+        "doublons": 4,
+        "valides": 86,
+        "remplacements": 3,
+        "en_vigueur": 333
+      },
+      "2026-12-04": {
+        "lignes": 99,
+        "json": 2,
+        "annules": 3,
+        "patient_inconnu": 2,
+        "texte_absent": 3,
+        "doublons": 2,
+        "valides": 87,
+        "remplacements": 2,
+        "en_vigueur": 418
+      }
+    },
+    "documents": 418,
+    "patients": 196,
+    "age_moyen": 58.38,
+    "femmes": 214,
+    "documents_du_type": 122,
+    "age_moyen_du_service": 62.13
+  }
+}
