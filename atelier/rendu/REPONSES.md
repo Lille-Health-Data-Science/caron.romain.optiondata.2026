@@ -28,6 +28,7 @@ Votre DAG vient d'être créé, il est en pause. Vous l'activez le **mercredi 2 
 que chacune traite. Quand aura lieu l'exécution suivante ?
 
 Réponse :
+À l'activation le 2 décembre à 10 h 00, le scheduler rattrape deux exécutions : logical_date 2026-11-30 22:30 (export du 30 novembre) et 2026-12-01 22:30 (export du 1er décembre). Celle du 2 décembre n'est pas lancée, car 22 h 30 n'est pas passée. L'exécution suivante aura lieu le 2 décembre à 22 h 30 et traitera l'export du 2 décembre.
 
 ## B-2 · Rejouer un jour
 
@@ -36,6 +37,9 @@ dans l'index, et comment votre tâche `indexer` l'évite-t-elle ? Pourquoi les e
 en parallèle ?
 
 Réponse :
+Un rejeu aurait pu créer des doublons ou faire réapparaître un document remplacé depuis (comme CR97848, remplacé par CR59975), car le jour rejoué contient encore l'ancienne version. indexer l'évite : l'identifiant du document sert d'_id avec l'opération index, qui écrase au lieu d'ajouter, et elle relit les fichiers de tous les jours extraits pour ne pas réindexer les documents remplacés et supprimer ceux déjà présents. Après le rejeu, total_index = attendu = 418.
+
+Les exécutions ne doivent pas tourner en parallèle, car la liste des documents remplacés dépend de l'ordre des jours, et deux runs simultanés écriraient en même temps dans l'index et dans controles.ndjson, ce qui fausserait le contrôle.
 
 ## C-1 · Lire les résultats
 
